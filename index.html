@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Grand World Journey · 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark"></span>
+        <span>THE GRAND JOURNEY</span>
+        <span class="brand-year">· 2027</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="#overview">Overview</a>
+        <a href="#itinerary">Itinerary</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#hotels">Hotels</a>
+        <a href="#transport">Transport</a>
+        <a href="#transfers">Transfers</a>
+        <a href="#activities">Activities</a>
+        <a href="#dining">Dining</a>
+        <a href="#budget">Budget</a>
+        <a href="#evidence" class="nav-cta">Evidence</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. HERO -->
+    <section class="hero">
+      <div class="hero-media" role="img" aria-label="Milan Cathedral towering above Piazza del Duomo"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-inner">
+        <p class="eyebrow gold reveal">FEBRUARY 9–28, 2027 &nbsp;·&nbsp; ONE TRAVELER &nbsp;·&nbsp; RESEARCH PORTFOLIO</p>
+        <h1 class="reveal">The world,<br /><em>beautifully explored.</em></h1>
+        <p class="hero-lead reveal">A twenty-day luxury research itinerary from New York through Paris, Milan, Rome, Lucerne, Kraków, Athens, and Kathmandu — backed by 230 archived screenshots.</p>
+        <div class="hero-actions reveal">
+          <a href="#overview" class="btn btn-gold">Explore the Route</a>
+          <a href="#evidence" class="btn btn-outline">Inspect 230 Proofs</a>
+        </div>
+        <div class="hero-strip reveal">
+          <div><span>ROUTE</span><strong>NYC → 7 Cities → NYC</strong></div>
+          <div><span>ACCOMMODATION</span><strong>17 Hotel Nights · 2 Overnight Flights</strong></div>
+          <div><span>DIETARY</span><strong>Halal Dining Itinerary</strong></div>
+          <div><span>BUDGET</span><strong>~$28.6K of $45K Target ($50K Max)</strong></div>
+        </div>
+      </div>
+      <a href="#overview" class="scroll-cue" aria-label="Scroll down">
+        <span>SCROLL</span>
+        <div class="scroll-line"></div>
+      </a>
+    </section>
+
+    <!-- 2. OVERVIEW & ROUTE -->
+    <section id="overview" class="section ivory">
+      <div class="container">
+        <div class="split-intro">
+          <div class="reveal">
+            <p class="eyebrow dark">THE JOURNEY AT A GLANCE</p>
+            <h2>Twenty days.<br /><em>Seven remarkable capitals.</em></h2>
+          </div>
+          <div class="intro-right reveal">
+            <p>A curated luxury-travel presentation pairing five-star hotels, business-class flights, high-speed rail, private transfers, iconic cultural sights, and halal dining across Europe and the Himalayas. Every fare, room type, ticket price, and restaurant selection is backed by local screenshot evidence.</p>
+          </div>
+        </div>
+
+        <div class="kpi-row reveal">
+          <div class="kpi"><strong>20</strong><span>Calendar Days</span></div>
+          <div class="kpi"><strong>17</strong><span>Hotel Nights</span></div>
+          <div class="kpi"><strong>7</strong><span>Destinations</span></div>
+          <div class="kpi"><strong>8</strong><span>Transit Legs</span></div>
+          <div class="kpi"><strong>230</strong><span>Evidence Images</span></div>
+        </div>
+
+        <!-- Interactive SVG World Route Map -->
+        <div class="route-card reveal">
+          <div class="route-card-head">
+            <div>
+              <p class="eyebrow gold">THE GLOBAL ROUTE</p>
+              <h3>New York to the Himalayas</h3>
+            </div>
+            <div class="route-head-actions">
+              <div class="map-view-toggle" role="tablist" aria-label="Map view">
+                <button class="map-toggle-btn active" data-map-view="world">Global Route</button>
+                <button class="map-toggle-btn" data-map-view="europe">European Detail</button>
+              </div>
+              <p class="route-hint">Natural Earth projection · Hover or click any pin to inspect &amp; jump.</p>
+            </div>
+          </div>
+          <div class="map-wrap" id="route-map-wrap"></div>
+          <div class="route-ribbon">
+            <span>New York (JFK)</span><i>→</i>
+            <a href="#dest-paris">Paris</a><i>→</i>
+            <a href="#dest-milan">Milan</a><i>→</i>
+            <a href="#dest-rome">Rome</a><i>→</i>
+            <a href="#dest-lucerne">Lucerne</a><i>→</i>
+            <a href="#dest-krakow">Kraków</a><i>→</i>
+            <a href="#dest-athens">Athens</a><i>→</i>
+            <a href="#dest-kathmandu">Kathmandu</a><i>→</i>
+            <span>New York (JFK)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE CHRONOLOGICAL ITINERARY -->
+    <section id="itinerary" class="section charcoal">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow gold">CHRONOLOGICAL ITINERARY</p>
+            <h2>Every day, <em>choreographed.</em></h2>
+          </div>
+          <div class="filter-pills" id="itinerary-filters"></div>
+        </div>
+        <div class="timeline-controls reveal">
+          <span id="itinerary-count" class="muted-light">Showing 20 days</span>
+          <div class="btn-group">
+            <button class="chip-btn" id="expand-all-days">Expand All</button>
+            <button class="chip-btn" id="collapse-all-days">Collapse All</button>
+          </div>
+        </div>
+        <div class="timeline" id="itinerary-timeline"></div>
+      </div>
+    </section>
+
+    <!-- 4. SEVEN DESTINATIONS -->
+    <section id="destinations" class="section ivory destinations-wrapper">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow dark">EDITORIAL CHAPTERS</p>
+            <h2>Seven cities, <em>curated in full.</em></h2>
+          </div>
+          <p class="muted-dark">Switch tabs within any destination to explore highlights, stay, dining, and local proof screenshots.</p>
+        </div>
+      </div>
+      <div id="destination-chapters"></div>
+    </section>
+
+    <!-- 5. HOTEL PORTFOLIO -->
+    <section id="hotels" class="section charcoal">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow gold">THE HOTEL PORTFOLIO</p>
+            <h2>Seven five-star <em>addresses.</em></h2>
+          </div>
+          <div class="ceiling-widget">
+            <div class="ceiling-top">
+              <span>HOTEL CEILING UTILIZATION</span>
+              <strong id="hotel-ceiling-text">$11,333.96 / $20,000</strong>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="hotel-ceiling-bar"></div></div>
+            <small id="hotel-ceiling-note">56.7% of ceiling · $8,666.04 remaining headroom</small>
+          </div>
+        </div>
+        <div class="hotel-grid" id="hotel-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. FLIGHTS & TRAIN -->
+    <section id="transport" class="section ivory">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow dark">FLIGHTS &amp; HIGH-SPEED RAIL</p>
+            <h2>Eight seamless <em>connections.</em></h2>
+          </div>
+          <p class="muted-dark">Paris → Milan is a flight (AF1012). Milan → Rome is the sole rail leg (VIP direct). Rome/Kraków connect via Zürich.</p>
+        </div>
+        <div class="transport-summary reveal">
+          <div><span>TOTAL FLIGHTS &amp; TRAIN (USD)</span><strong>$9,084.82</strong></div>
+          <div><span>CABIN STANDARD</span><strong>Business / Mint / VIP Rail</strong></div>
+          <div><span>DOCUMENTED TICKETS</span><strong>8 of 8 Legs Archived</strong></div>
+        </div>
+        <div class="transport-grid" id="transport-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. AIRPORT & STATION TRANSFERS -->
+    <section id="transfers" class="section charcoal">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow gold">GROUND TRANSFERS</p>
+            <h2>Door-to-terminal <em>precision.</em></h2>
+          </div>
+          <p class="muted-light">Pickup times are separated explicitly from flight/train departures to prevent scheduling confusion.</p>
+        </div>
+        <div class="transfer-list" id="transfer-list"></div>
+      </div>
+    </section>
+
+    <!-- 8. ACTIVITIES & ATTRACTIONS -->
+    <section id="activities" class="section ivory">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow dark">CURATED EXPERIENCES</p>
+            <h2>Landmarks, museums &amp; <em>private summits.</em></h2>
+          </div>
+          <div class="filter-pills dark" id="activity-filters"></div>
+        </div>
+        <div class="activity-grid" id="activity-grid"></div>
+      </div>
+    </section>
+
+    <!-- 9. RESTAURANT ITINERARY -->
+    <section id="dining" class="section charcoal">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow gold">CULINARY &amp; HALAL ITINERARY</p>
+            <h2>Curated culinary <em>experiences.</em></h2>
+          </div>
+          <p class="muted-light">Breakfast is taken at the hotel each morning, with lunch and dinner curated across each destination.</p>
+        </div>
+        <div class="dining-controls reveal">
+          <div class="filter-pills" id="dining-city-filters"></div>
+          <select id="dining-halal-filter" class="styled-select" aria-label="Filter by halal status">
+            <option value="">All Entries (Incl. Transit)</option>
+            <option value="halal_100">100% Halal (All Selected Restaurants)</option>
+            <option value="avs_certified">100% Halal · Independent Certified (AVS)</option>
+          </select>
+        </div>
+        <div class="dining-grid" id="dining-grid"></div>
+      </div>
+    </section>
+
+    <!-- 10. BUDGET BREAKDOWN -->
+    <section id="budget" class="section ivory">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow dark">FINANCIAL ARCHITECTURE</p>
+            <h2>Every dollar, <em>accounted for.</em></h2>
+          </div>
+          <div class="budget-toggle" role="tablist" aria-label="Budget view mode">
+            <button class="toggle-btn active" data-mode="verifiedFx">Owner-Verified Budget ($28,606.72)</button>
+            <button class="toggle-btn" data-mode="provisional">Project Brief ($28,467.97)</button>
+          </div>
+        </div>
+
+        <div class="budget-layout reveal">
+          <div class="budget-visual">
+            <div class="donut-wrap" id="budget-donut"></div>
+            <div class="budget-total-card">
+              <span id="budget-mode-label">OWNER-VERIFIED USD CALCULATIONS</span>
+              <strong id="budget-grand-total">$28,606.72</strong>
+              <small id="budget-remaining">$16,393.28 under $45,000 target · $21,393.28 under $50,000 max</small>
+            </div>
+          </div>
+
+          <div class="budget-details">
+            <div id="budget-bars"></div>
+            <div class="budget-benchmarks">
+              <div>
+                <div class="bench-head"><span>vs. Target Budget ($45,000)</span><strong id="bench-target-pct">63.6%</strong></div>
+                <div class="progress-track light"><div class="progress-fill gold" id="bench-target-bar"></div></div>
+              </div>
+              <div>
+                <div class="bench-head"><span>vs. Maximum Cap ($50,000)</span><strong id="bench-max-pct">57.2%</strong></div>
+                <div class="progress-track light"><div class="progress-fill charcoal" id="bench-max-bar"></div></div>
+              </div>
+            </div>
+            <p class="fx-footnote" id="fx-footnote"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FULL EVIDENCE GALLERY -->
+    <section id="evidence" class="section charcoal">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow gold">PRIMARY PROOF ARCHIVE</p>
+            <h2>Full evidence <em>gallery.</em></h2>
+          </div>
+          <p class="muted-light" id="evidence-count">230 screenshots indexed</p>
+        </div>
+
+        <div class="gallery-toolbar reveal">
+          <input type="search" id="evidence-search" placeholder="Search flight numbers, hotels, restaurants, tickets, filenames..." />
+          <select id="evidence-city" aria-label="Filter by city">
+            <option value="">All Sections</option>
+            <option value="paris">Paris</option>
+            <option value="milan">Milan</option>
+            <option value="rome">Rome</option>
+            <option value="lucerne">Lucerne</option>
+            <option value="krakow">Kraków</option>
+            <option value="athens">Athens</option>
+            <option value="kathmandu">Kathmandu</option>
+            <option value="transportation">Transportation</option>
+          </select>
+          <select id="evidence-category" aria-label="Filter by category">
+            <option value="">All Categories</option>
+            <option value="Hotels">Hotels</option>
+            <option value="Transport">Transport &amp; Transfers</option>
+            <option value="Activities">Activities &amp; Tickets</option>
+            <option value="Restaurants">Restaurants</option>
+          </select>
+          <label class="checkbox-pill">
+            <input type="checkbox" id="evidence-highlighted-only" />
+            <span>Key Proofs Only</span>
+          </label>
+        </div>
+
+        <div class="evidence-grid" id="evidence-grid"></div>
+        <div class="load-more-wrap">
+          <button class="btn btn-outline" id="evidence-load-more" hidden>Load More Screenshots</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <span>THE GRAND JOURNEY</span>
+          <span class="brand-year">· 2027</span>
+        </div>
+        <p class="footer-tagline">The world, beautifully explored.</p>
+      </div>
+      <div class="footer-meta">
+        <p>Luxury Travel Research Presentation · February 9–28, 2027</p>
+        <p>Planning itinerary — not a live booking confirmation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Evidence Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Evidence image viewer" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button class="lb-close" id="lb-close" aria-label="Close viewer">&times;</button>
+      <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous image">&#8249;</button>
+      <button class="lb-nav lb-next" id="lb-next" aria-label="Next image">&#8250;</button>
+      <div class="lb-stage">
+        <img id="lb-img" src="" alt="" />
+      </div>
+      <div class="lb-caption-bar">
+        <div class="lb-caption-text">
+          <span class="lb-meta" id="lb-meta"></span>
+          <p id="lb-caption"></p>
+        </div>
+        <div class="lb-actions">
+          <span class="lb-counter" id="lb-counter"></span>
+          <a id="lb-open" href="#" target="_blank" rel="noopener" class="chip-btn">Open Original ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "trip": {
+    "title": "The Grand World Journey",
+    "subtitle": "A luxury international itinerary",
+    "start": "February 9, 2027",
+    "end": "February 28, 2027",
+    "travelers": 1,
+    "departure": "Newark (EWR) or New York (JFK)",
+    "budget_min": 40000,
+    "budget_max": 50000,
+    "currency": "USD"
+  },
+  "destinations": [
+    {
+      "name": "Paris",
+      "country": "France",
+      "dates": "Feb 10-13",
+      "nights": 3,
+      "emoji": "🇫🇷"
+    },
+    {
+      "name": "Milan",
+      "country": "Italy",
+      "dates": "Feb 13-15",
+      "nights": 2,
+      "emoji": "🇮🇹"
+    },
+    {
+      "name": "Rome",
+      "country": "Italy",
+      "dates": "Feb 15-18",
+      "nights": 3,
+      "emoji": "🇮🇹"
+    },
+    {
+      "name": "Lucerne",
+      "country": "Switzerland",
+      "dates": "Feb 18-20",
+      "nights": 2,
+      "emoji": "🇨🇭"
+    },
+    {
+      "name": "Krakow",
+      "country": "Poland",
+      "dates": "Feb 20-22",
+      "nights": 2,
+      "emoji": "🇵🇱"
+    },
+    {
+      "name": "Athens",
+      "country": "Greece",
+      "dates": "Feb 22-25",
+      "nights": 3,
+      "emoji": "🇬🇷"
+    },
+    {
+      "name": "Kathmandu",
+      "country": "Nepal",
+      "dates": "Feb 25-28",
+      "nights": 3,
+      "emoji": "🇳🇵"
+    }
+  ],
+  "items": [],
+  "generated": "2026-12-19"
+}

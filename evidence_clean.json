@@ -1,0 +1,83 @@
+{
+  "trip_name": "The Grand Journey 2027",
+  "evidence_count": 6,
+  "evidence": [
+    {
+      "title": "FlixBus Rome–Lucerne",
+      "destination": "Lucerne",
+      "category": "intercity_transport",
+      "url": "https://www.flixbus.com/bus-routes/bus-rome-lucerne",
+      "page_title": "Bus from Rome to Luzern - Affordable bus tickets",
+      "screenshot": "assets/evidence/35-lucerne-intercity-transport-bus-from-rome-to-luzern-affordable-bus-ticke-a3487c6.png",
+      "visible_price_lines": [
+        "From $73.98",
+        "You can pick up a bus ticket from Rome to Luzern for just $73.98 - that's way cheaper than traveling by any other method."
+      ],
+      "verification_status": "estimated",
+      "verification_note": "Provider advertises fares from $73.98. Not a February 18, 2027 quote.",
+      "captured_at": "2026-12-19T03:32:37.023399+00:00"
+    },
+    {
+      "title": "FlixBus Lucerne–Kraków",
+      "destination": "Krakow",
+      "category": "intercity_transport",
+      "url": "https://global.flixbus.com/bus-routes/bus-lucerne-krakow",
+      "page_title": "Bus Luzern to Kraków - Buy affordable tickets",
+      "screenshot": "assets/evidence/33-krakow-intercity-transport-bus-luzern-to-krak-w-buy-affordable-tickets-f-7fd09cd.png",
+      "visible_price_lines": [],
+      "verification_status": "unverified",
+      "verification_note": "Official route page captured. No February 20, 2027 fare was visible.",
+      "captured_at": "2026-12-19T03:32:29.100392+00:00"
+    },
+    {
+      "title": "Irhal Milan halal guide",
+      "destination": "Milan",
+      "category": "halal_restaurants",
+      "url": "https://irhal.com/en/city/milan/section/muslim-visitor-information/halal-food-and-groceries",
+      "page_title": "Halal food and groceries in Milan | Irhal",
+      "screenshot": "assets/evidence/19-milan-halal-restaurants-halal-food-and-groceries-in-milan-irhal-fc7503c.png",
+      "visible_price_lines": [],
+      "verification_status": "unverified",
+      "verification_note": "Guide distinguishes certified restaurants, restaurant claims, and community reports. Verify directly with each restaurant.",
+      "captured_at": "2026-12-19T03:31:47.552932+00:00"
+    },
+    {
+      "title": "Zabihah Lucerne directory",
+      "destination": "Lucerne",
+      "category": "halal_restaurants",
+      "url": "https://www.zabihah.com/subregion/5046096a-9f3a-11ef-956c-6045bdeb9f57/luzern",
+      "page_title": "Halal Places & Prayer Spaces in Luzern — Zabihah",
+      "screenshot": "assets/evidence/18-lucerne-halal-restaurants-halal-places-prayer-spaces-in-luzern-7a1cdb2.png",
+      "visible_price_lines": [],
+      "verification_status": "unverified",
+      "verification_note": "Directory reports eight community-verified halal restaurants. Not proof of independent certification.",
+      "captured_at": "2026-12-19T03:31:44.670218+00:00"
+    },
+    {
+      "title": "Zabihah Rome directory",
+      "destination": "Rome",
+      "category": "halal_restaurants",
+      "url": "https://www.zabihah.com/halal-restaurants/roma-lazio-it",
+      "page_title": "Halal Restaurants in Roma, IT — 32 Places",
+      "screenshot": "assets/evidence/21-rome-halal-restaurants-halal-restaurants-in-roma-it-32-places-99aba82.png",
+      "visible_price_lines": [],
+      "verification_status": "unverified",
+      "verification_note": "Directory reports 32 halal restaurants. Check each restaurant's current halal status.",
+      "captured_at": "2026-12-19T03:31:54.513419+00:00"
+    },
+    {
+      "title": "Black Gold Restaurant Instagram",
+      "destination": "Kathmandu",
+      "category": "halal_restaurants",
+      "url": "https://www.instagram.com/theblackgoldrestaurant/?hl=en",
+      "page_title": "The Black Gold Restaurant (@theblackgoldrestaurant) • Instagram photos and videos",
+      "screenshot": "assets/evidence/16-kathmandu-halal-restaurants-the-black-gold-restaurant-theblackgoldrestau-00ae9ed.png",
+      "visible_price_lines": [],
+      "verification_status": "unverified",
+      "verification_note": "Restaurant's own Instagram claims 100% halal. This is a self-reported claim, not independent certification.",
+      "captured_at": "2026-12-19T03:31:39.754725+00:00"
+    }
+  ],
+  "excluded_capture_count": 36,
+  "notice": "Captured pages are not proof of February 2027 availability unless explicitly stated."
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Grand World Journey | 2027</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#">THE GRAND JOURNEY<span> &middot; 2027</span></a>
+  <nav>
+    <a href="#itinerary">Itinerary</a>
+    <a href="#research">Research</a>
+    <a href="#budget">Budget</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="eyebrow">FEBRUARY 09 &mdash; 28, 2027 &middot; 7 DESTINATIONS</p>
+    <h1>The world,<br><em>beautifully explored.</em></h1>
+    <p class="hero-sub">An extraordinary journey across Europe and Asia.</p>
+    <a class="hero-button" href="#itinerary">EXPLORE THE JOURNEY <span>&darr;</span></a>
+  </div>
+  <div class="hero-index">01 / 07<br>THE WORLD EDITION</div>
+</section>
+
+<main>
+<section class="intro section-wrap">
+  <div>
+    <p class="eyebrow dark">THE JOURNEY AT A GLANCE</p>
+    <h2>Twenty days.<br><em>Seven unforgettable cities.</em></h2>
+  </div>
+  <div class="intro-copy">
+    <p>Beginning in Paris and traveling through Italy, Switzerland, Poland, Greece and Nepal, this itinerary brings together culture, architecture, cuisine and remarkable experiences.</p>
+    <div class="stats">
+      <div><strong>20</strong><span>CALENDAR DAYS</span></div>
+      <div><strong>18</strong><span>HOTEL NIGHTS</span></div>
+      <div><strong>7</strong><span>DESTINATIONS</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="itinerary" class="section-wrap">
+  <div class="section-heading">
+    <div><p class="eyebrow dark">THE ROUTE</p><h2>A journey through <em>seven worlds.</em></h2></div>
+    <p class="muted">February 10&ndash;28, 2027</p>
+  </div>
+  <div id="destination-grid" class="destination-grid"></div>
+</section>
+
+<section class="route-band">
+  <p class="eyebrow">THE ROUTE, IN ORDER</p>
+  <div class="route-line">PARIS <span>&rarr;</span> MILAN <span>&rarr;</span> ROME <span>&rarr;</span> LUCERNE <span>&rarr;</span> KRAKOW <span>&rarr;</span> ATHENS <span>&rarr;</span> KATHMANDU</div>
+</section>
+
+<section id="research" class="section-wrap research-section">
+  <div class="section-heading">
+    <div><p class="eyebrow dark">THE RESEARCH COLLECTION</p><h2>Every detail, <em>considered.</em></h2></div>
+    <p class="muted" id="result-count"></p>
+  </div>
+  <div class="notice">
+    <strong>Research status &middot; Important</strong>
+    <p>These are research leads, not confirmed bookings. Source pages may show general information rather than February 2027 prices or availability. Every result retains its current verification label.</p>
+  </div>
+  <div class="filters">
+    <input id="search" type="search" placeholder="Search hotels, restaurants, attractions...">
+    <select id="city-filter"><option value="">All destinations</option></select>
+    <select id="category-filter">
+      <option value="">All categories</option>
+      <option value="hotels">Hotels</option>
+      <option value="halal_restaurants">Halal restaurants</option>
+      <option value="attractions">Attractions</option>
+      <option value="activities">Experiences & activities</option>
+      <option value="intercity_transport">Intercity transport</option>
+      <option value="international_flights">International flights</option>
+      <option value="budget">Budget research</option>
+    </select>
+    <select id="status-filter">
+      <option value="">All statuses</option>
+      <option value="verified">Verified</option>
+      <option value="estimated">Estimated</option>
+      <option value="unverified">Unverified</option>
+      <option value="unconfirmed">Unconfirmed</option>
+      <option value="unavailable">Unavailable</option>
+    </select>
+  </div>
+  <div id="research-grid" class="research-grid"></div>
+  <p id="no-results" class="no-results" hidden>No matching research results. Try changing your filters.</p>
+</section>
+
+<section id="budget" class="budget-section">
+  <div class="section-wrap budget-inner">
+    <div>
+      <p class="eyebrow">THE FINANCIAL OVERVIEW</p>
+      <h2>A considered<br><em>travel investment.</em></h2>
+      <p class="budget-copy">The proposed total budget is a planning target. A complete, date-specific cost breakdown has not yet been verified.</p>
+    </div>
+    <div class="budget-number">
+      <span>PROPOSED TOTAL BUDGET</span>
+      <strong>$40,000&ndash;<br>$50,000</strong>
+      <small>USD &middot; ONE TRAVELER</small>
+      <div class="budget-line"></div>
+      <p>Flights &middot; Hotels &middot; Ground transport<br>Dining &middot; Attractions &middot; Experiences</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-wrap planning">
+  <p class="eyebrow dark">IMPORTANT TRIP DETAILS</p>
+  <div class="planning-grid">
+    <div><span>TRAVEL DATES</span><strong>February 9&ndash;28, 2027</strong></div>
+    <div><span>TRAVELERS</span><strong>1 traveler</strong></div>
+    <div><span>DEPARTURE AIRPORTS</span><strong>EWR or JFK</strong></div>
+    <div><span>DINING REQUIREMENT</span><strong>Fully halal restaurants only</strong></div>
+  </div>
+  <p class="fine-print">No reservations, purchases or bookings have been made. Prices and availability must be confirmed directly with providers before any travel decisions.</p>
+</section>
+</main>
+
+<footer>
+  <div class="brand">THE GRAND JOURNEY <span>&middot; 2027</span></div>
+  <p>RESEARCH-BASED ITINERARY &middot; PREPARED DECEMBER 2026</p>
+  <p class="footer-small">A planning presentation. Not a booking confirmation.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
