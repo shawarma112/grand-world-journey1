@@ -32,10 +32,12 @@ li{font:14px Arial,sans-serif;color:#e4e8e3;margin:6px 0}
 .notice{margin:35px 0;padding:20px;border:1px solid var(--line);color:var(--muted);font:13px Arial,sans-serif}
 .back{color:var(--gold);font:12px Arial,sans-serif;text-decoration:none}
 footer{padding:30px;text-align:center;color:var(--muted);font:11px Arial,sans-serif}
+.language-switch{display:flex;gap:8px;align-items:center;justify-content:flex-end;font:12px Arial,sans-serif;color:var(--gold);white-space:nowrap}.language-switch button{border:1px solid var(--gold);background:transparent;color:inherit;padding:7px 10px;border-radius:20px;cursor:pointer}.language-switch button.lang-active{background:var(--gold);color:#172019}#google_translate_element{position:absolute;left:-9999px;top:-9999px}.goog-te-banner-frame,.skiptranslate iframe{display:none!important}body{top:0!important}
 </style>
 </head>
 <body>
 <header>
+<div class="language-switch" aria-label="Language selection"><button type="button" id="lang-en" class="lang-active">🇬🇧 English</button><span>|</span><button type="button" id="lang-fr">🇫🇷 Français</button></div>
 <div class="eyebrow">The Grand Journey · 2027</div>
 <h1>Research,<br>with evidence.</h1>
 <p>Source captures, visible prices, and verification notes for the proposed February 2027 journey.</p>
@@ -131,5 +133,12 @@ footer{padding:30px;text-align:center;color:var(--muted);font:11px Arial,sans-se
     </div>
 </main>
 <footer>THE GRAND JOURNEY · RESEARCH EVIDENCE · 2027</footer>
+<div id="google_translate_element" aria-hidden="true"></div>
+<script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,fr',autoDisplay:false},'google_translate_element');}
+function setSiteLanguage(lang){const c=document.querySelector('.goog-te-combo');if(!c){window.siteLanguageWanted=lang;return;}c.value=lang;c.dispatchEvent(new Event('change'));document.getElementById('lang-en').classList.toggle('lang-active',lang==='en');document.getElementById('lang-fr').classList.toggle('lang-active',lang==='fr');}
+document.getElementById('lang-en').addEventListener('click',()=>setSiteLanguage('en'));document.getElementById('lang-fr').addEventListener('click',()=>setSiteLanguage('fr'));
+window.addEventListener('load',()=>{const t=setInterval(()=>{if(document.querySelector('.goog-te-combo')){clearInterval(t);if(window.siteLanguageWanted)setSiteLanguage(window.siteLanguageWanted);}},250);setTimeout(()=>clearInterval(t),12000);});
+</script><script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

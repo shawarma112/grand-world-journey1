@@ -963,3 +963,13 @@ em { font-style: italic; font-weight: 400; color: var(--gold); }
   .route-card { padding: 22px; }
   .mini-gallery { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Bilingual presentation switch */
+.language-switch{display:flex;align-items:center;gap:8px;margin-left:auto;margin-right:16px;font:12px Arial,sans-serif;color:var(--gold);white-space:nowrap;position:relative;z-index:1001}
+.language-switch button{border:1px solid rgba(215,189,131,.35);background:transparent;color:inherit;padding:8px 10px;border-radius:30px;cursor:pointer;font:inherit;transition:all .2s}
+.language-switch button:hover,.language-switch button.lang-active{background:var(--gold);color:#172019;border-color:var(--gold)}
+#google_translate_element{position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden}
+.goog-te-banner-frame,.skiptranslate iframe{display:none!important}
+body{top:0!important}
+.goog-te-gadget{font-size:0!important}
+@media(max-width:900px){.language-switch{margin-left:0;margin-right:10px;gap:5px}.language-switch button{padding:6px 8px;font-size:11px}}
